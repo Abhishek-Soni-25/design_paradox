@@ -98,15 +98,3 @@ Weight: 130.1 g | Motor Temp: 92.5 C
 /ESP32_LoadCell_TempMonitor
  ├── README.md
  └── main.ino
-
-📝 License
-
-MIT License. Free to use and modify.
-
-📬 Author
-
-Project by Abhishek Soni
-
----
-
-If you want, I can generate a **GitHub banner, wiring diagram image, or license file** too.
